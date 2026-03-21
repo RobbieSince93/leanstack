@@ -349,7 +349,7 @@ function WorkoutLog({workoutData,setWorkoutData,onRestStart}){
                   <div style={{fontSize:"14px",fontWeight:"700",color:done?C.green:C.text,lineHeight:1.2}}>{ex.name}</div>
                   <div style={{fontSize:"11px",color:C.dim,marginTop:"2px"}}>{ex.note}</div>
                 </div>
-                <button onClick={()=>window.open(`https://www.tiktok.com/search?q=${encodeURIComponent(ex.name+" exercise tutorial")}`,"_blank")} style={{
+                <button onClick={()=>{const query=encodeURIComponent(ex.name+" exercise tutorial");window.location.href=`snssdk1233://search?keyword=${query}`;setTimeout(()=>{window.open(`https://www.tiktok.com/search?q=${query}`,"_blank");},500);}} style={{
                   flexShrink:0,background:"rgba(255,255,255,0.06)",border:`1px solid ${C.border2}`,
                   borderRadius:"8px",padding:"0",cursor:"pointer",
                   display:"flex",alignItems:"center",justifyContent:"center",gap:"4px",
